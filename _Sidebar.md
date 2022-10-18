@@ -10,3 +10,7 @@
 
   * _[Améliorer la gestion de réservation de salles dans l’établissement](https://github.com/nicolas-zanardo/tp_imie_java/wiki/besoins-et-contraintes-lies-au-projet#am%C3%A9liorer-la-gestion-de-r%C3%A9servation-de-salles-dans-l%C3%A9tablissement)_
   * _[La Formation](https://github.com/nicolas-zanardo/tp_imie_java/wiki/besoins-et-contraintes-lies-au-projet#la-formation)_
+  * _[La maintenance](https://github.com/nicolas-zanardo/tp_imie_java/wiki/besoins-et-contraintes-lies-au-projet#la-maintenance)_
+  * _[La gestion de salles et personnel](https://github.com/nicolas-zanardo/tp_imie_java/wiki/besoins-et-contraintes-lies-au-projet#la-gestion-de-salles-et-personnel)_
+
+* [Ses contraintes techniques et son architecture](https://github.com/nicolas-zanardo/tp_imie_java/wiki/besoins-et-contraintes-lies-au-projet#ses-contraintes-techniques-et-son-architecture)
