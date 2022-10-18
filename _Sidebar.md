@@ -16,3 +16,5 @@
 * [Ses contraintes techniques et son architecture](https://github.com/nicolas-zanardo/tp_imie_java/wiki/besoins-et-contraintes-lies-au-projet#ses-contraintes-techniques-et-son-architecture)
 
 **[3 - La réalisation](la-réalisation)**
+* [Use Case](https://github.com/nicolas-zanardo/tp_imie_java/wiki/la-r%C3%A9alisation#use-case)
+* [Maquette](https://github.com/nicolas-zanardo/tp_imie_java/wiki/la-r%C3%A9alisation#maquette)
