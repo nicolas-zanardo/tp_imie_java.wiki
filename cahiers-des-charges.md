@@ -56,23 +56,7 @@ Pour utiliser l'application, il sera obligatoire de se connecter via une page d'
 
 Une fois l'utilisateur connecté, les responbles de gestion pourra accéder à une page dédié à la création, suppression et modification d'une formation ; cette page se composera d'un nom, des dates de début et de fin ainsi qu'une liste de classe et de formateur. Le formulaire sera enregistré dans une table formation.
 
-Pour créer une formation les responsables de gestion devront pouvoir créer, modifier, supprimer des salles et avec leur type qui leur appartient (fonctionnalité de la salle), mais aussi planifier les salles et formations.
-
-Ce qui comprend sept pages au total pour les responsables de gestion:
-
-1. Liste des formations
-
-2. Gestion des formations
-
-3. Liste des type de salle
-
-4. Gestion des type de salle
-
-5. Liste des salles
-
-6. Gestion des salles
-
-7. Planifier les formations avec leur salle
+Pour créer une formation les responsables de gestion devront pouvoir créer, modifier, supprimer des salles et avec le type qui leur est attribué (ordinaire, munie d’ordi, multimédia, langue, amphi), mais aussi planifier les salles et formations.
 
 Une page pour que les étudiants, les professeurs et intervenants afin qu'ils consultent leur planning.
 
