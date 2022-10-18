@@ -1,7 +1,12 @@
 # Brief du cahier des charges
 
 ## la spécification 
+
 L'école IMIE a sollicité l'entreprise DEVaction pour la réalisation d'une application web dans le cadre de son activité de centre de formation. IMIE a évoqué un besoin de gestion de ses salles, personnel et étudiant, mais aussi de planification.
+
+L'application comportera plusieurs types d'utilisateurs avec des droits et action différentes, tel que : le responsable de gestion, Professeur/intervenant, Responsable de maintenance, responsable global et étudiant.
+
+Cette application devra être accessible sur un PC local ou depuis un téléphone mobile
 
 
 ## Attendue de l’application
