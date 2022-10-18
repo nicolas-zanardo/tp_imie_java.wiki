@@ -43,9 +43,9 @@ Une page pour que les étudiants, les professeurs et intervenants afin qu'ils co
 
 Les profs et intervenant auront la possibilité de laisser des remarques.
 
-Les responsables de maintenance pourront consulter les problèmes.
+Les responsables de maintenance pourront consulter une liste de problèmes ou en détail .
 
-Les responsable global pourrons ajouter des utilisateurs; étudiants, RG, RF, formateur, resp maintenance.
+Les responsable global pourront consulter la liste des utilisateurs, manager l'identité des utilisateur et lui attribuer une catégorie.
 
 
 
