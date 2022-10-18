@@ -21,7 +21,7 @@ mais non exigée.
 
 ### graphique Web
 
-Pour utiliser l'application, il sera obligatoire de se connecter via un moyen d'authentification qui utilise un système JWT.
+Pour utiliser l'application, il sera obligatoire de se connecter via une page d'authentification qui utilise un système JWT.
 
 Une fois l'utilisateur connecté, les responbles de gestion pourra accéder à une page dédié à la création et modification d'une formation ; cette page se composera d'un nom, des dates de début et de fin ainsi qu'une liste de classe et de formateur. Le formulaire sera enregistré dans une table formation.
 
