@@ -64,7 +64,7 @@ pour un traitement massif (ex : ajout d’une promo)
 
 #### La Formation
 La formation possède, une salle avec des élèves et un formateur. La date de la formation peut-être ponctuelle avec une date d'entrée et de fin ou bien récurrente.
-Le planning des formations personnalisé pourront être consultables par tous les utilisateurs ayant le statut de professeur/intervenant ou d'étudiants.
+Le planning des formations personnalisé pourront être consultables par tous les utilisateurs ayant le statut de professeur/intervenant ou d'étudiant.
 Les professeurs/intervenant pourrons laisser des remarques sur les salles afin que la maintenance soit informé.
 
 #### La maintenance
