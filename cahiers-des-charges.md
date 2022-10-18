@@ -20,11 +20,11 @@ mais non exigée.
 * Test des différentes routes en utilisant le module de test et Postman
 
 ### graphique Web
-* Page d’accueil du site avec login si vous avez implémenté les token
-* Définir une formation. Proposer une vue qui permette de réaliser le point 6)
-des besoins. Le formulaire doit proposer dans des combobox une liste de
-formateurs et une liste de classes. Le résultat crée une nouvelle entrée dans
-la table formation.
+
+Pour utiliser l'application, il sera obligatoire de se connecter via un moyen d'authentification qui utilise un système JWT.
+
+Une fois l'utilisateur connecté, l'utilisateur pourra accéder à une page dédié à la création d'une formation ; cette page se composera d'un nom, des dates de début et de fin ainsi qu'une liste de classe et de formateur. Le formulaire sera enregistré dans une table formation.
+
 
 
 
