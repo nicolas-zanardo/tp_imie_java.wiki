@@ -77,7 +77,7 @@ Les salles peuvent être : crées, modifié, supprimé alors que les utilisateur
 
 ### Ses contraintes techniques et son architecture
 
-La réalisation du projet comporte deux applications réalisées avec java spring. Une application sera un serveur API REST qui gère la base de données et qui fournit un résultat en format JSON à la deuxième application qui aura pour rôle d'interface graphique pour l'utilisateur final.
+La réalisation du projet comporte deux applications réalisées avec java spring. Une application sera un serveur API REST qui gère la base de données et qui fournit un résultat en format JSON à la deuxième application qui aura pour rôle d'interface graphique à l'utilisateur final.
 
 
 ## La réalisation
