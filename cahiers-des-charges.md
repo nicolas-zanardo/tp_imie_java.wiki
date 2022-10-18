@@ -27,19 +27,23 @@ Une fois l'utilisateur connecté, les responbles de gestion pourra accéder à u
 
 Pour créer une formation les responsables de gestion devront pouvoir créer, modifier, supprimer des salles et avec leur type qui leur appartient (fonctionnalité de la salle), mais aussi planifier les salles et formations.
 
-Ce qui comprend cinq pages au total pour les responsables de gestion:
+Ce qui comprend sept pages au total pour les responsables de gestion:
 
 1. Liste des formations
 
 2. Gestion des formations
 
-3. Gestion des type de salle
+3. Liste des type de salle
 
-4. Gestion des salles
+4. Gestion des type de salle
 
-5. Planifier les formations avec leur salle
+5. Liste des salles
 
-Une page pour que les étudiants, les professeurs et intervenants afin qu'ils consultent leur planning
+6. Gestion des salles
+
+7. Planifier les formations avec leur salle
+
+Une page pour que les étudiants, les professeurs et intervenants afin qu'ils consultent leur planning.
 
 Les profs et intervenant auront la possibilité de laisser des remarques.
 
