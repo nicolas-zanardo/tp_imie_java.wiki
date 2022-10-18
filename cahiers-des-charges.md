@@ -23,6 +23,8 @@ L'application comportera également plusieurs types d'utilisateurs avec des droi
 
 ## Besoins et contraintes liés au projet
 
+### L’analyse et l’expression de ses besoins fonctionnels 
+
 #### Améliorer la gestion de réservation de salles dans l’établissement
 
 1. Une salle est caractérisée par son no, son nom, le nombre de places, son
@@ -59,8 +61,6 @@ modifier l’état du pb : initial, en cours, terminé.
 (étudiants, RG, RF, formateur, resp maintenance) en utilisant une vue de
 l’application. Il peut aussi envoyer un fichier de format à choisir (xls, xml)
 pour un traitement massif (ex : ajout d’une promo)
-
-### L’analyse et l’expression de ses besoins fonctionnels 
 
 #### La Formation
 La formation possède, une salle avec des élèves et un formateur. La date de la formation peut-être ponctuelle avec une date d'entrée et de fin ou bien récurrente.
