@@ -80,7 +80,7 @@ Les salles peuvent être : crées, modifié, supprimé alors que les utilisateur
 La réalisation du projet comporte deux applications réalisées avec java spring. Une application sera un serveur API REST qui gère la base de données et qui fournit un résultat en format JSON à la deuxième application qui aura pour rôle d'interface graphique pour l'utilisateur final.
 
 
-### La réalisation
+## La réalisation
 
 #### Use Case
 ![TP_java_IMIE_use_case](https://user-images.githubusercontent.com/40481879/196456781-23752894-0698-49c6-9c51-27fcd3741fc6.svg)
