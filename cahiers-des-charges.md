@@ -23,7 +23,13 @@ mais non exigée.
 
 Pour utiliser l'application, il sera obligatoire de se connecter via un moyen d'authentification qui utilise un système JWT.
 
-Une fois l'utilisateur connecté, les responbles de gestion pourra accéder à une page dédié à la création d'une formation ; cette page se composera d'un nom, des dates de début et de fin ainsi qu'une liste de classe et de formateur. Le formulaire sera enregistré dans une table formation.
+Une fois l'utilisateur connecté, les responbles de gestion pourra accéder à une page dédié à la création et modification d'une formation ; cette page se composera d'un nom, des dates de début et de fin ainsi qu'une liste de classe et de formateur. Le formulaire sera enregistré dans une table formation.
+
+Pour créer une formation les responsables de gestion devront pouvoir créer, modifier, supprimer des salles et avec leur type qui leur appartient (fonctionnalité de la salle), planifier les salles et formations.
+
+Ce qui comprend quatre pages au total pour les responsable de gestion.
+
+
 
 
 
