@@ -17,7 +17,7 @@ La réalisation du projet comporte deux applications réalisées avec java sprin
 mais non exigée.
 * Test des différentes routes en utilisant le module de test et Postman
 
-### graphique Web
+### Graphique Web
 
 Pour utiliser l'application, il sera obligatoire de se connecter via une page d'authentification qui utilise un système JWT.
 
