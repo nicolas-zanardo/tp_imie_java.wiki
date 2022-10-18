@@ -1,7 +1,7 @@
 # Brief du cahier des charges
 
 ## la spécification 
-Le centre de formation de l'IMIE a un besoin d'une application web pour la gestion et réservation de salle.
+L'école IMIE a sollicité l'entreprise DEVaction pour la réalisation d'une application web dans le cadre de son activité de centre de formation. IMIE a évoqué un besoin de gestion de ses salles, personnel et étudiant, mais aussi de planification.
 
 
 ## Attendue de l’application
