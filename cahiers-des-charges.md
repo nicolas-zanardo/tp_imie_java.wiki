@@ -23,11 +23,21 @@ mais non exigée.
 
 Pour utiliser l'application, il sera obligatoire de se connecter via une page d'authentification qui utilise un système JWT.
 
-Une fois l'utilisateur connecté, les responbles de gestion pourra accéder à une page dédié à la création et modification d'une formation ; cette page se composera d'un nom, des dates de début et de fin ainsi qu'une liste de classe et de formateur. Le formulaire sera enregistré dans une table formation.
+Une fois l'utilisateur connecté, les responbles de gestion pourra accéder à une page dédié à la création, suppression et modification d'une formation ; cette page se composera d'un nom, des dates de début et de fin ainsi qu'une liste de classe et de formateur. Le formulaire sera enregistré dans une table formation.
 
-Pour créer une formation les responsables de gestion devront pouvoir créer, modifier, supprimer des salles et avec leur type qui leur appartient (fonctionnalité de la salle), planifier les salles et formations.
+Pour créer une formation les responsables de gestion devront pouvoir créer, modifier, supprimer des salles et avec leur type qui leur appartient (fonctionnalité de la salle), mais aussi planifier les salles et formations.
 
-Ce qui comprend quatre pages au total pour les responsables de gestion.
+Ce qui comprend cinq pages au total pour les responsables de gestion:
+
+1. Liste des formations
+
+2. Gestion des formations
+
+3. Gestion des type de salle
+
+4. Gestion des salles
+
+5. Planifier les formations avec leur salle
 
 Une page pour que les étudiants, les professeurs et intervenants afin qu'ils consultent leur planning
 
@@ -35,10 +45,7 @@ Les profs et intervenant auront la possibilité de laisser des remarques.
 
 Les responsables de maintenance pourront consulter les problèmes.
 
-Les responsable global pourrons ajouté des utilisateurs; étudiantts, RG, RF, formateur, resp maintenance.
-
-
-
+Les responsable global pourrons ajouter des utilisateurs; étudiants, RG, RF, formateur, resp maintenance.
 
 
 
