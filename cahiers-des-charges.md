@@ -4,8 +4,6 @@
 Le centre de formation de l'IMIE a un besoin d'une application web pour la gestion et réservation de salle.
 
 
-## Maquette
-
 ## Attendue de l’application
 
 ### La conception
@@ -51,6 +49,6 @@ Les responsables de maintenance pourront consulter une liste de problèmes ou en
 
 Les responsable global pourront consulter la liste des utilisateurs, manager l'identité des utilisateur et lui attribuer une catégorie.
 
-
+## Maquette
 
 ## Expression des besoins
