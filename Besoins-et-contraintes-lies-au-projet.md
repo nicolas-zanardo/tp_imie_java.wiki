@@ -1,5 +1,3 @@
-## Besoins et contraintes liés au projet
-
 ### L’analyse et l’expression de ses besoins fonctionnels 
 
 #### Améliorer la gestion de réservation de salles dans l’établissement
