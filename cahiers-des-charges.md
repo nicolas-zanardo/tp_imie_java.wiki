@@ -3,16 +3,28 @@
 ## Contexte et présentation du projet 
 
 ### Contexte : 
-L'école IMIE a sollicité l'entreprise DEVaction pour la réalisation d'une application web dans le cadre de son activité de centre de formation. IMIE a évoqué un besoin de gestion de ses salles, personnels et étudiants, mais aussi de planification.
+
+L'IMIE est une école de la filiale IFCV qui est organisme spécialisé depuis 30 ans sur la formation en alternance. Le groupe forme environ 1600 étudiants chaque année.
+
+Suite à un besoin d'amélioration sur la gestion des réservations de salles dans l'établissement, l'IMIE nous a sollicité pour la création d'une application web.
 
 ### Objectif :
-L'application comportera plusieurs types d'utilisateurs avec des droits et action différentes, tel que : le responsable de gestion, Professeur/intervenant, Responsable de maintenance, responsable global et étudiant, responsables pédagogiques
+
+Cette application permettra de facilité :
+
+- la gestion et planification des salles
+
+- la gestion du personnel et étudiant
+
+- la consultation d'un calendrier et la remontée des problèmes rencontrés dans une salle.
+
+L'application comportera également plusieurs types d'utilisateurs avec des droits et action différentes, tel que : le responsable de gestion, Professeur/intervenant, Responsable de maintenance, responsable global et étudiant, responsables pédagogiques.
+
 
 ## Besoins et contraintes liés au projet
 
-### L’analyse et l’expression de ses besoins fonctionnels 
-
 #### Améliorer la gestion de réservation de salles dans l’établissement
+
 1. Une salle est caractérisée par son no, son nom, le nombre de places, son
 type (ordinaire, munie d’ordi, multimédia, langue, amphi)
 2. Uns salle doit pouvoir être ajoutée, modifiée, supprimée, du système de
@@ -48,25 +60,19 @@ modifier l’état du pb : initial, en cours, terminé.
 l’application. Il peut aussi envoyer un fichier de format à choisir (xls, xml)
 pour un traitement massif (ex : ajout d’une promo)
 
+### L’analyse et l’expression de ses besoins fonctionnels 
 
+#### La Formation
+La formation possède, une salle avec des élèves et un formateur. La date de la formation peut-être ponctuelle avec une date d'entrée et de fin ou bien récurrente.
+Le planning des formations personnalisé pourront être consultables par tous les utilisateurs ayant le statut de professeur/intervenant et d'étudiants.
+Les professeurs/intervenant pourrons laisser des remarques sur les salles afin que la maintenance soit informé.
 
-#### Graphique Web
+#### La maintenance
+La liste des problèmes rencontré par professeurs/intervenant pourrons être consulté et déclaré comme ticket avec un flag: initial, en cours, terminé.
+Les personnes de la maintenance pourront vérifier sur le planning les salles non occupé.
 
-Pour utiliser l'application, il sera obligatoire de se connecter via une page d'authentification qui utilise un système JWT.
-
-Une fois l'utilisateur connecté, les responbles de gestion pourra accéder à une page dédié à la création, suppression et modification d'une formation ; cette page se composera d'un nom, des dates de début et de fin ainsi qu'une liste de classe et de formateur. Le formulaire sera enregistré dans une table formation.
-
-Pour créer une formation les responsables de gestion devront pouvoir créer, modifier, supprimer des salles et avec le type qui leur est attribué (ordinaire, munie d’ordi, multimédia, langue, amphi), mais aussi planifier les salles et formations.
-
-Une page pour que les étudiants, les professeurs et intervenants afin qu'ils consultent leur planning.
-
-Les profs et intervenant auront la possibilité de laisser des remarques.
-
-Les responsables de maintenance pourront consulter une liste de problèmes ou en détail .
-
-Les responsable global pourront consulter la liste des utilisateurs, manager l'identité des utilisateur et lui attribuer une catégorie.
-
-#### Maquette
+#### La gestion de salles et personnel
+Les salles peuvent être : crées, modifié, supprimé alors que les utilisateurs peuvent seulement être ajouté.
 
 
 ### Ses contraintes techniques et son architecture
@@ -74,16 +80,12 @@ Les responsable global pourront consulter la liste des utilisateurs, manager l'i
 La réalisation du projet comporte deux applications réalisées avec java spring. Une application sera un serveur API REST qui gère la base de données et qui fournit un résultat en format JSON à la deuxième application qui aura pour rôle d'interface graphique pour l'utilisateur final.
 
 
-
-
-
-
-
-
 ### La réalisation
 
-* Use Case
+#### Use Case
 ![TP_java_IMIE_use_case](https://user-images.githubusercontent.com/40481879/196456781-23752894-0698-49c6-9c51-27fcd3741fc6.svg)
+
+#### Maquette
 
 
 * Schéma complet de la base de données (il sera généré par Jmerise)
