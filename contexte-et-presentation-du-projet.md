@@ -1,5 +1,3 @@
-## Contexte et présentation du projet 
-
 ### Contexte : 
 
 L'IMIE est une école de la filiale IFCV qui est organisme spécialisé depuis 30 ans sur la formation en alternance. Le groupe forme environ 1600 étudiants chaque année.
