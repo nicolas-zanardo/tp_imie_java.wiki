@@ -82,10 +82,10 @@ La réalisation du projet comporte deux applications réalisées avec java sprin
 
 ## La réalisation
 
-#### Use Case
+### Use Case
 ![TP_java_IMIE_use_case](https://user-images.githubusercontent.com/40481879/196456781-23752894-0698-49c6-9c51-27fcd3741fc6.svg)
 
-#### Maquette
+### Maquette
 
 
 * Schéma complet de la base de données (il sera généré par Jmerise)
