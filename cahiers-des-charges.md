@@ -53,7 +53,7 @@ Les responsable global pourront consulter la liste des utilisateurs, manager l'i
 ### La réalisation
 
 * Use Case
-![TP_java_IMIE_use_case](https://user-images.githubusercontent.com/40481879/196442283-f4cdc2b4-7bf2-4a60-8a4b-75a22af015d9.svg)
+![TP_java_IMIE_use_case](https://user-images.githubusercontent.com/40481879/196456781-23752894-0698-49c6-9c51-27fcd3741fc6.svg)
 
 
 * Schéma complet de la base de données (il sera généré par Jmerise)
