@@ -10,6 +10,11 @@
 
 **// TODO**
 
+### SQL
+
+https://imieparis-my.sharepoint.com/:u:/r/personal/nicolas_zanardo_imie-paris_fr/Documents/Blocs-notes/MCD_tp_spring.mcd?csf=1&web=1&e=41wEbi
+
+
 * Schéma complet de la base de données (il sera généré par Jmerise)
 * réaliser l’API en Spring. L’implémentation de token JWT est souhaitable
 mais non exigée.
