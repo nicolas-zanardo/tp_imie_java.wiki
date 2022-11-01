@@ -14,8 +14,7 @@
 
 #### MCD
 
-
-![Screenshot from 2022-10-27 22-21-49](https://user-images.githubusercontent.com/40481879/198390258-66e321c0-d197-453e-9a44-5b6bf93bcbbc.png)
+![Screenshot from 2022-11-01 12-18-26](https://user-images.githubusercontent.com/40481879/199221614-eea61164-72b3-489b-b8f5-a17ef5f45da0.png)
 
 
 
