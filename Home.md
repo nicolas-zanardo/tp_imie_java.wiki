@@ -4,4 +4,4 @@
 
 **PDF du Brief des cahiers des charges**
 
-L'application doit être en JAVA spring boot - jdk 8, elle consiste à améliorer la gestion de réservation de salles dans l'établissement.
+L'application doit être en JAVA spring boot - jdk 17.05, elle consiste à améliorer la gestion de réservation de salles dans l'établissement.
