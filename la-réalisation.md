@@ -14,11 +14,13 @@
 
 #### MCD
 
-![Screenshot from 2022-11-09 14-41-49](https://user-images.githubusercontent.com/40481879/200845559-36e308e7-fee3-4c83-b75b-1e1752e65d2b.png)
+![MCD](https://user-images.githubusercontent.com/40481879/201534502-3e1b5bb9-eb45-4a15-b1b5-6d064808f9c1.png)
+
 
 #### MLD
 
-![Screenshot from 2022-11-09 14-47-12](https://user-images.githubusercontent.com/40481879/200847045-f10a52fc-533f-4ab9-b494-d349d50f146c.png)
+
+![MLD](https://user-images.githubusercontent.com/40481879/201534497-08d16656-77de-49e6-9ddc-42d7295d06e1.png)
 
 
 * Schéma complet de la base de données (il sera généré par Jmerise)
